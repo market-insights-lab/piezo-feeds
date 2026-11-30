@@ -1230,5 +1230,33 @@
   "segment": "Defense – Land, Sea & Air",
   "dedupe": "navigationssicherheit und dringliche obsolszenzbeseitigung u212a 1. un|bundesamt für ausrüstung, informationste",
   "link": "https://ted.europa.eu/en/notice/-/detail/787611-2025"
+ },
+ "830693-2026": {
+  "id": "830693-2026",
+  "date": "2026-11-30",
+  "country": "Ireland",
+  "category": "Laboratory, optical and precision equipments (excl. glasses)",
+  "title": "LA3981C-UCC-CFT for the Supply of Underwater Sound Recording and Ancillary Devices",
+  "buyer": "Education Procurement Service (EPS)",
+  "deadline": "2027-01-07",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Defense – Land, Sea & Air",
+  "dedupe": "la3981c-ucc-cft for the supply of underwater sound recording and ancil|education procurement service (eps)",
+  "link": "https://ted.europa.eu/en/notice/-/detail/830693-2026"
+ },
+ "829961-2026": {
+  "id": "829961-2026",
+  "date": "2026-11-30",
+  "country": "Italy",
+  "category": "Electronic, electromechanical and electrotechnical supplies",
+  "title": "Procedura finalizzata all'approvvigionamento di materiale RF necessario per l'upgrade dei ricevitori L, P, K e C_low del Sardinia Radio Telescope. Detti prodotti includeranno, a titolo esemplificativo e non certamente esaustivo: amplificatori, isolatori, mixer, power splitter, step attenuator, filtri, materiale per allestimento rack.",
+  "buyer": "OSSERVATORIO ASTRONOMICO DI CAGLIARI",
+  "deadline": "",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Astronomy – Ground-based",
+  "dedupe": "procedura finalizzata all'approvvigionamento di materiale rf necessari|osservatorio astronomico di cagliari",
+  "link": "https://ted.europa.eu/en/notice/-/detail/829961-2026"
  }
 }
