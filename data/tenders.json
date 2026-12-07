@@ -1272,5 +1272,19 @@
   "segment": "Defense – Land, Sea & Air",
   "dedupe": "purchase of a high-quality autonomous underwater vehicle (glider)|university of turku",
   "link": "https://ted.europa.eu/en/notice/-/detail/836733-2026"
+ },
+ "849986-2026": {
+  "id": "849986-2026",
+  "date": "2026-12-07",
+  "country": "Netherlands",
+  "category": "Research and experimental development services",
+  "title": "Access to the Gran Telescopio Canarias (GTC) Research Infrastructure",
+  "buyer": "Radboud Universiteit Nijmegen",
+  "deadline": "",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Astronomy – Ground-based",
+  "dedupe": "access to the gran telescopio canarias (gtc) research infrastructure|radboud universiteit nijmegen",
+  "link": "https://ted.europa.eu/en/notice/-/detail/849986-2026"
  }
 }
