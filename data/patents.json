@@ -4132,5 +4132,18 @@
   ],
   "relevance": "Medium",
   "why": "Competitor filing: CTS (incl. Ferroperm, Noliac); field: Industrial Manufacturing & Measurement; piezo application"
+ },
+ "US39842163": {
+  "id": "US39842163",
+  "title": "Crows foot mount",
+  "link": "https://patentscope.wipo.int/search/en/detail.jsf?docId=US39842163",
+  "abstract": "<p id=\"p-a-0001-en\">The present invention providers a mounting device for a piezoelectric transformer including a stem section for attachment to a printed circuit board and a transformer mounting section. The transformer section includes an upper extension for contacting an upper surface of the piezoelectric transformer and a lower extension for contacting a lower surface of the piezoelectric transformer. The upper and lower extensions together define an opening for receiving a piezoelectric transformer. Also provided is a piezoelectric transformer including mounting devices according to the present invention. </p>",
+  "date": "2002-12-05",
+  "applicant": "POHL KENNETH R.",
+  "feed": "Competitors",
+  "competitor": "",
+  "segments": [],
+  "relevance": "Low",
+  "why": "Applicant not on the competitor list"
  }
 }

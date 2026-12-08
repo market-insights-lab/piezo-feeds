@@ -1286,5 +1286,33 @@
   "segment": "Astronomy – Ground-based",
   "dedupe": "access to the gran telescopio canarias (gtc) research infrastructure|radboud universiteit nijmegen",
   "link": "https://ted.europa.eu/en/notice/-/detail/849986-2026"
+ },
+ "852465-2026": {
+  "id": "852465-2026",
+  "date": "2026-12-08",
+  "country": "Poland, Spain",
+  "category": "Aircraft operating services",
+  "title": "Frontex Surveillance Aircraft Services with mid-range manned fixed wing aircraft 2028-2031",
+  "buyer": "European Border and Coast Guard Agency (FRONTEX)",
+  "deadline": "",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Aviation – Commercial",
+  "dedupe": "frontex surveillance aircraft services with mid-range manned fixed win|european border and coast guard agency (",
+  "link": "https://ted.europa.eu/en/notice/-/detail/852465-2026"
+ },
+ "851052-2026": {
+  "id": "851052-2026",
+  "date": "2026-12-08",
+  "country": "Italy",
+  "category": "Electronic, electromechanical and electrotechnical supplies",
+  "title": "Acquisizione di componentistica elettronica varia necessaria per l'upgrade tecnologico dei ricevitori L, P, K e C_low del Sardinia Radio Telescope.",
+  "buyer": "OSSERVATORIO ASTRONOMICO DI CAGLIARI",
+  "deadline": "2027-01-15",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Astronomy – Ground-based",
+  "dedupe": "acquisizione di componentistica elettronica varia necessaria per l'upg|osservatorio astronomico di cagliari",
+  "link": "https://ted.europa.eu/en/notice/-/detail/851052-2026"
  }
 }
