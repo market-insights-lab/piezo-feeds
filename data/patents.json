@@ -4145,5 +4145,20 @@
   "segments": [],
   "relevance": "Low",
   "why": "Applicant not on the competitor list"
+ },
+ "US212742273": {
+  "id": "US212742273",
+  "title": "Modular Vehicle Engine Component Actuator",
+  "link": "https://patentscope.wipo.int/search/en/detail.jsf?docId=US212742273",
+  "abstract": "<p id=\"p-0001\" num=\"0000\">A modular vehicle engine component actuator comprising a first module including a motor, a printed circuit board, and a motor shaft. A second module includes a gear train and an output shaft. The first module is coupled to the second module in a relationship with the motor shaft extending into the second module and into coupling relationship with the gear train in the second module. The first and second modules define respective first and second openings and interior cavities in communication with each other. The first and second modules are coupled together in a relationship with the printed circuit board positioned between the motor in the first module and the gear train in the second module. The motor shaft extends through a hole in the printed circuit board and into coupling relationship with the gear train in the second module.</p>",
+  "date": "2018-03-01",
+  "applicant": "CTS Corporation",
+  "feed": "Competitors",
+  "competitor": "CTS (incl. Ferroperm, Noliac)",
+  "segments": [
+   "Industrial Manufacturing & Measurement"
+  ],
+  "relevance": "Medium",
+  "why": "Competitor filing: CTS (incl. Ferroperm, Noliac); field: Industrial Manufacturing & Measurement; piezo application"
  }
 }
