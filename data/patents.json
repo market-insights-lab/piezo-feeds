@@ -4160,5 +4160,18 @@
   ],
   "relevance": "Medium",
   "why": "Competitor filing: CTS (incl. Ferroperm, Noliac); field: Industrial Manufacturing & Measurement; piezo application"
+ },
+ "IN211695721": {
+  "id": "IN211695721",
+  "title": "ACTUATOR AND SENSOR ASSEMBLY",
+  "link": "https://patentscope.wipo.int/search/en/detail.jsf?docId=IN211695721",
+  "abstract": "An actuator and sensor assembly comprising respective sensor and actuatorhousings defining an interior chamber. Clips on the sensor housing engage theactuator housing for coupling the sensor and actuator housings together. The sensorhousing includes a wall defining a pocket. A connector with a sensor couples to thesensor housing in a relationship wherein the sensor extends into the sensor housingpocket. A movable piston is located in the interior chamber and a tube thereondefines a receptacle for a magnet located adjacent the pocket. The piston is seatedon a flexible diaphragm. An actuator shaft includes one end coupled to the pistonand an opposite end coupled to a movable object. A plurality of pins in the actuatorhousing mount the assembly to a support bracket. The sensor senses changes inthe magnetic field in response to changes in the position of the magnet relative to the5 sensor.Refer to Figure 2",
+  "date": "2015-10-09",
+  "applicant": "CTS CORPORATION",
+  "feed": "Competitors",
+  "competitor": "CTS (incl. Ferroperm, Noliac)",
+  "segments": [],
+  "relevance": "Low",
+  "why": "CTS (incl. Ferroperm, Noliac): piezo patent outside the six business fields"
  }
 }
