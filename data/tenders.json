@@ -1342,5 +1342,19 @@
   "segment": "Defense – Land, Sea & Air",
   "dedupe": "agreement for supply of spare legacy towed array|ministerie van defensie",
   "link": "https://ted.europa.eu/en/notice/-/detail/863644-2026"
+ },
+ "868820-2026": {
+  "id": "868820-2026",
+  "date": "2026-12-15",
+  "country": "Lithuania",
+  "category": "Non-piloted aircraft",
+  "title": "Bepiločių orlaivių sistemų įsigijimas (AK) NUTRAUKTAS",
+  "buyer": "Valstybės sienos apsaugos tarnyba prie Lietuvos Respublikos vidaus reikalų ministerijos",
+  "deadline": "2026-12-18",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Aviation – Commercial",
+  "dedupe": "bepiločių orlaivių sistemų įsigijimas (ak) nutrauktas|valstybės sienos apsaugos tarnyba prie l",
+  "link": "https://ted.europa.eu/en/notice/-/detail/868820-2026"
  }
 }
