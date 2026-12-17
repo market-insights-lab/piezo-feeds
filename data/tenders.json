@@ -1356,5 +1356,33 @@
   "segment": "Aviation – Commercial",
   "dedupe": "bepiločių orlaivių sistemų įsigijimas (ak) nutrauktas|valstybės sienos apsaugos tarnyba prie l",
   "link": "https://ted.europa.eu/en/notice/-/detail/868820-2026"
+ },
+ "878491-2026": {
+  "id": "878491-2026",
+  "date": "2026-12-17",
+  "country": "France",
+  "category": "Ammunition for naval warfare",
+  "title": "Fourniture de cibles perdables d’entrainement à la lutte sous la mer aérolargables, destinées à l’entraînement élémentaire des équipages de la Marine nationale et réalisation de prestations associées",
+  "buyer": "Direction Générale de l’Armement / DOMN / Service des achats d'armement",
+  "deadline": "",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Defense – Land, Sea & Air",
+  "dedupe": "fourniture de cibles perdables d’entrainement à la lutte sous la mer a|direction générale de l’armement / domn ",
+  "link": "https://ted.europa.eu/en/notice/-/detail/878491-2026"
+ },
+ "877918-2026": {
+  "id": "877918-2026",
+  "date": "2026-12-17",
+  "country": "Sweden",
+  "category": "Astronomical and optical instruments",
+  "title": "Two Large Etalons",
+  "buyer": "Stockholms universitet",
+  "deadline": "2027-01-29",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Astronomy – Ground-based",
+  "dedupe": "two large etalons|stockholms universitet",
+  "link": "https://ted.europa.eu/en/notice/-/detail/877918-2026"
  }
 }
