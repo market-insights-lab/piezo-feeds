@@ -1384,5 +1384,19 @@
   "segment": "Astronomy – Ground-based",
   "dedupe": "two large etalons|stockholms universitet",
   "link": "https://ted.europa.eu/en/notice/-/detail/877918-2026"
+ },
+ "894505-2026": {
+  "id": "894505-2026",
+  "date": "2026-12-23",
+  "country": "Austria",
+  "category": "Satellite earth stations",
+  "title": "„Optical Ground Station“",
+  "buyer": "AIT Austrian Institute of Technology GmbH",
+  "deadline": "",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Space – Optical Inter-Satellite Communication",
+  "dedupe": "„optical ground station“|ait austrian institute of technology gmb",
+  "link": "https://ted.europa.eu/en/notice/-/detail/894505-2026"
  }
 }
