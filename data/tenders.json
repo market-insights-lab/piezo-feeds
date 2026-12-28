@@ -1398,5 +1398,33 @@
   "segment": "Space – Optical Inter-Satellite Communication",
   "dedupe": "„optical ground station“|ait austrian institute of technology gmb",
   "link": "https://ted.europa.eu/en/notice/-/detail/894505-2026"
+ },
+ "904118-2026": {
+  "id": "904118-2026",
+  "date": "2026-12-28",
+  "country": "Italy",
+  "category": "Electronic, electromechanical and electrotechnical supplies",
+  "title": "Fornitura di un backend digitale radioastronomico a banda ultralarga (3U OpenVPX VITA 65 allineato SOSA Direct RF) comprensivo di cestello raffreddato 3U OpenVPX, ambiente di sviluppo grafico dataflow e supporto specialistico HW/SW/FW per INAF Osservatorio Astronomico di Cagliari.",
+  "buyer": "OSSERVATORIO ASTRONOMICO DI CAGLIARI",
+  "deadline": "2027-02-04",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Astronomy – Ground-based",
+  "dedupe": "fornitura di un backend digitale radioastronomico a banda ultralarga (|osservatorio astronomico di cagliari",
+  "link": "https://ted.europa.eu/en/notice/-/detail/904118-2026"
+ },
+ "904810-2026": {
+  "id": "904810-2026",
+  "date": "2026-12-28",
+  "country": "Norway",
+  "category": "Chairs",
+  "title": "Market survey: Teleskopamfi to Lura neighbourhood house",
+  "buyer": "Sandnes kommune",
+  "deadline": "",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Astronomy – Ground-based",
+  "dedupe": "market survey: teleskopamfi to lura neighbourhood house|sandnes kommune",
+  "link": "https://ted.europa.eu/en/notice/-/detail/904810-2026"
  }
 }
