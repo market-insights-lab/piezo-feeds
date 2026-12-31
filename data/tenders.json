@@ -1426,5 +1426,19 @@
   "segment": "Astronomy – Ground-based",
   "dedupe": "market survey: teleskopamfi to lura neighbourhood house|sandnes kommune",
   "link": "https://ted.europa.eu/en/notice/-/detail/904810-2026"
+ },
+ "911556-2026": {
+  "id": "911556-2026",
+  "date": "2026-12-31",
+  "country": "Italy",
+  "category": "Astronomical and optical instruments",
+  "title": "Pda 429 del 2026 - Fornitura di un telescopio principale dotato di due telescopi ausiliari, un canale H-alfa a banda stretta, del controllo/integrazione nel sito e di uno strumento di piano focale H-alfa a banda stretta, presso la sede \"A. Riccò\" dell'Osservatorio Astrofisico di Catania",
+  "buyer": "OSSERVATORIO ASTROFISICO DI CATANIA",
+  "deadline": "2027-03-01",
+  "relevance": "Medium",
+  "why": "System level: platform that typically integrates piezo actuators or transducers – demand signal for OEM customers",
+  "segment": "Astronomy – Ground-based",
+  "dedupe": "pda 429 del 2026 - fornitura di un telescopio principale dotato di due|osservatorio astrofisico di catania",
+  "link": "https://ted.europa.eu/en/notice/-/detail/911556-2026"
  }
 }
